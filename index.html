@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>韩信点兵</title>
+</head>
+<body>
+
+<h2>韩信点兵计算器</h2>
+
+<p>按3排余数：</p>
+<input id="m1">
+
+<p>按5排余数：</p>
+<input id="m2">
+
+<p>按7排余数：</p>
+<input id="m3">
+
+<br><br>
+<button onclick="calc()">计算</button>
+
+<p id="result"></p>
+
+<script>
+function calc() {
+    var m1 = parseInt(document.getElementById("m1").value);
+    var m2 = parseInt(document.getElementById("m2").value);
+    var m3 = parseInt(document.getElementById("m3").value);
+
+    var c = (70*m1 + 21*m2 + 15*m3) % 105;
+
+    document.getElementById("result").innerText = "人数为：" + c;
+}
+</script>
+
+</body>
+</html>
